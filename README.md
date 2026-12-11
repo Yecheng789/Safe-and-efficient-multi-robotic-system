@@ -4,9 +4,9 @@
 ![Python](https://img.shields.io/badge/Language-Python%203.12-blue)
 ![Status](https://img.shields.io/badge/Status-Experimental-yellow)
 
-This project implements **DAS25, Assignment 4, Task 2** in Gazebo Harmonic. A warehouse management system (WMS) coordinates five robots as they unload a single conveyor and store cartons on four racks. The experiment tests how a fleet can share narrow aisles, keep track of its cargo and finish its deliveries when a robot runs low on charge or an aisle becomes blocked.
+This repository contains the final project from the Dependable Autonomous Systems course at KTH Royal Institute of Technology. A warehouse management system (WMS) coordinates five robots as they unload a single conveyor and store cartons on four racks. The experiment tests how a fleet can share narrow aisles, keep track of its cargo and finish its deliveries when a robot runs low on charge or an aisle becomes blocked.
 
-[Watch the recorded run (MP4)](artifacts/warehouse-demo.mp4) · [Read the experiment report (PDF)](artifacts/task2-report.pdf)
+[Watch the demo on YouTube](https://youtu.be/SU3ZyAhdhKU) · [View the recording (MP4)](artifacts/warehouse-demo.mp4) · [Read the experiment report (PDF)](artifacts/task2-report.pdf)
 
 ## Overview
 
