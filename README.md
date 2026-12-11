@@ -79,19 +79,6 @@ The supplied scenario produces this inventory.
 {'S3-1': 'A', 'S4-1': 'B', 'S1-2': 'C', 'S1-1': 'D', 'S2-1': 'E'}
 ```
 
-## Recorded run
-
-| Video time | What to watch |
-| --- | --- |
-| 00:02–00:07 | Empty R5 visits the southwest charger before accepting work. |
-| 00:09–00:15 | R1 closes its pincer around carton A and places it on its deck. The belt can now feed B. |
-| 00:17–00:26 | R1 has 6 charge units and needs 10. It stops while R5 reaches across and takes A. |
-| 00:41–00:47 | R5 lowers A onto bay S3-1, opens the fingers and retracts the arm. |
-| 00:50–00:52 | R2 encounters a pallet in the aisle. The WMS replans after its sidestep. |
-| 01:56–02:03 | R1 stores E on S2, completing the mission. |
-
-The reference run completed five pickups, one handoff, five shelf placements and two charging cycles in 123.375 simulated seconds. The fleet moved 72 grid cells. Its minimum measured base-center separation was 1.18 m across 4,934 samples. [Run summary](artifacts/result.json) · [Event trace](artifacts/trace.jsonl)
-
 ## Experiment configuration
 
 | Setting | Default | Source |
